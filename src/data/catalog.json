@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "ev001",
+    "title": "Se completa la Gran Pirámide de Guiza",
+    "description": "En Egipto se termina la pirámide más grande de Guiza, tumba del faraón Keops.",
+    "fact": "Fecha aproximada; fue el edificio más alto del mundo durante milenios.",
+    "year": -2560,
+    "era": "Antigüedad",
+    "theme": "Arte y cultura",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev002",
+    "title": "Primeros Juegos Olímpicos",
+    "description": "En Olimpia se celebran unos juegos deportivos en honor a Zeus que se repetirán durante siglos.",
+    "fact": "La tradición los sitúa en este año; solo había una prueba, la carrera del estadio.",
+    "year": -776,
+    "era": "Antigüedad",
+    "theme": "Deporte",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev003",
+    "title": "Fundación de Roma",
+    "description": "Según la tradición, Rómulo funda una ciudad junto al río Tíber que acabará dominando el Mediterráneo.",
+    "fact": "Es la fecha tradicional de la fundación, más legendaria que arqueológica.",
+    "year": -753,
+    "era": "Antigüedad",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev004",
+    "title": "Batalla de Maratón",
+    "description": "Los atenienses derrotan a un ejército persa desembarcado cerca de Atenas.",
+    "fact": "La leyenda del mensajero que corrió a anunciar la victoria da nombre a la carrera moderna.",
+    "year": -490,
+    "era": "Antigüedad",
+    "theme": "Guerras",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev005",
+    "title": "Se completa el Partenón",
+    "description": "Atenas termina su templo más famoso, dedicado a la diosa Atenea, en lo alto de la Acrópolis.",
+    "fact": "Sus columnas están ligeramente curvadas para corregir ilusiones ópticas.",
+    "year": -432,
+    "era": "Antigüedad",
+    "theme": "Arte y cultura",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev006",
+    "title": "Se funda la Biblioteca de Alejandría",
+    "description": "En Egipto se crea la mayor biblioteca del mundo antiguo, centro del saber helenístico.",
+    "fact": "Fecha aproximada, bajo los primeros Ptolomeos.",
+    "year": -283,
+    "era": "Antigüedad",
+    "theme": "Arte y cultura",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev007",
+    "title": "Aníbal cruza los Alpes",
+    "description": "Un general cartaginés cruza los Alpes con su ejército y elefantes para atacar Roma por sorpresa.",
+    "fact": "Perdió buena parte de sus tropas en la travesía, pero aterrorizó a Roma durante años.",
+    "year": -218,
+    "era": "Antigüedad",
+    "theme": "Guerras",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev008",
+    "title": "Roma expulsa a los cartagineses de Hispania",
+    "description": "Las legiones de Escipión derrotan a Cartago en la península ibérica y se quedan con ella.",
+    "fact": "Hispania sería romana durante más de seis siglos.",
+    "year": -206,
+    "era": "Antigüedad",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev009",
+    "title": "Asesinato de Julio César",
+    "description": "Un grupo de senadores apuñala al dictador romano en pleno Senado.",
+    "fact": "Entre los conspiradores estaba Bruto, a quien César consideraba casi un hijo.",
+    "year": -44,
+    "era": "Antigüedad",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev010",
+    "title": "Muerte de Séneca",
+    "description": "El filósofo cordobés, maestro de Nerón, se quita la vida obligado por el emperador.",
+    "fact": "Sus cartas sobre cómo vivir siguen leyéndose hoy.",
+    "year": 65,
+    "era": "Antigüedad",
+    "theme": "Arte y cultura",
+    "scope": "España"
+  },
+  {
+    "id": "ev011",
+    "title": "Trajano, emperador de Roma",
+    "description": "Un hispano nacido en Itálica, cerca de Sevilla, se convierte en emperador romano.",
+    "fact": "Con él el Imperio alcanzó su máxima extensión territorial.",
+    "year": 98,
+    "era": "Antigüedad",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev012",
+    "title": "Caída del Imperio romano de Occidente",
+    "description": "El último emperador romano de Occidente es depuesto por un jefe germano.",
+    "fact": "La parte oriental, con capital en Constantinopla, duró mil años más.",
+    "year": 476,
+    "era": "Antigüedad",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev013",
+    "title": "La Hégira",
+    "description": "Mahoma huye de La Meca a Medina; ese viaje marca el inicio del calendario musulmán.",
+    "fact": "Medina significa, precisamente, la ciudad del Profeta.",
+    "year": 622,
+    "era": "Edad Media",
+    "theme": "Política",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev014",
+    "title": "Desembarco musulmán en la península",
+    "description": "Tropas musulmanas cruzan el estrecho y derrotan al rey visigodo Rodrigo.",
+    "fact": "Comienza así al-Ándalus, que durará casi ocho siglos en el sur peninsular.",
+    "year": 711,
+    "era": "Edad Media",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev015",
+    "title": "Batalla de Roncesvalles",
+    "description": "La retaguardia del ejército de Carlomagno es emboscada en un paso de los Pirineos.",
+    "fact": "La derrota se convirtió en leyenda con la Canción de Roldán.",
+    "year": 778,
+    "era": "Edad Media",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev016",
+    "title": "Carlomagno, emperador",
+    "description": "El rey de los francos es coronado emperador en Roma por el papa.",
+    "fact": "Su imperio abarcaba buena parte de la Europa occidental.",
+    "year": 800,
+    "era": "Edad Media",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev017",
+    "title": "Abderramán III, califa de Córdoba",
+    "description": "El emir cordobés se proclama califa y convierte Córdoba en una de las grandes capitales del mundo.",
+    "fact": "Mandó construir la ciudad palatina de Medina Azahara.",
+    "year": 929,
+    "era": "Edad Media",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev018",
+    "title": "Alfonso VI toma Toledo",
+    "description": "El rey leonés conquista Toledo, antigua capital visigoda, a los musulmanes.",
+    "fact": "La ciudad se convirtió en centro de traducción del árabe al latín.",
+    "year": 1085,
+    "era": "Edad Media",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev019",
+    "title": "Manuscrito del Cantar de mio Cid",
+    "description": "Se copia el cantar de gesta que narra las hazañas del Cid Campeador.",
+    "fact": "Es el manuscrito conservado; el poema se compuso unas décadas antes.",
+    "year": 1207,
+    "era": "Edad Media",
+    "theme": "Arte y cultura",
+    "scope": "España"
+  },
+  {
+    "id": "ev020",
+    "title": "Batalla de las Navas de Tolosa",
+    "description": "Una coalición de reinos cristianos derrota a los almohades en Sierra Morena.",
+    "fact": "Abrió el valle del Guadalquivir a la conquista castellana.",
+    "year": 1212,
+    "era": "Edad Media",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev021",
+    "title": "Carta Magna",
+    "description": "Los barones ingleses obligan a su rey a firmar un documento que limita su poder.",
+    "fact": "Es uno de los antecedentes de las constituciones modernas.",
+    "year": 1215,
+    "era": "Edad Media",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev022",
+    "title": "Fundación de la Universidad de Salamanca",
+    "description": "Alfonso IX crea en Salamanca una de las universidades más antiguas de Europa.",
+    "fact": "Su fachada plateresca esconde la famosa rana.",
+    "year": 1218,
+    "era": "Edad Media",
+    "theme": "Arte y cultura",
+    "scope": "España"
+  },
+  {
+    "id": "ev023",
+    "title": "Primera piedra de la catedral de Burgos",
+    "description": "Comienza a construirse la gran catedral gótica burgalesa.",
+    "fact": "Allí está enterrado el Cid, bajo el crucero.",
+    "year": 1221,
+    "era": "Edad Media",
+    "theme": "Arte y cultura",
+    "scope": "España"
+  },
+  {
+    "id": "ev024",
+    "title": "Marco Polo parte hacia Asia",
+    "description": "Un joven mercader veneciano emprende el viaje que lo llevará a la corte del gran kan.",
+    "fact": "Tardó más de tres años en llegar a China por la Ruta de la Seda.",
+    "year": 1271,
+    "era": "Edad Media",
+    "theme": "Exploraciones",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev025",
+    "title": "Ibn Battuta inicia sus viajes",
+    "description": "Un jurista de Tánger sale de peregrinación y acaba recorriendo medio mundo conocido.",
+    "fact": "Viajó más distancia que Marco Polo, hasta la India y China.",
+    "year": 1325,
+    "era": "Edad Media",
+    "theme": "Exploraciones",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev026",
+    "title": "Caída de Constantinopla",
+    "description": "Los otomanos toman la capital bizantina tras un asedio con grandes cañones.",
+    "fact": "Muchos sabios huyeron a Italia con manuscritos griegos.",
+    "year": 1453,
+    "era": "Edad Media",
+    "theme": "Guerras",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev027",
+    "title": "Rendición de Granada",
+    "description": "El último reino musulmán de la península se entrega a los Reyes Católicos.",
+    "fact": "Boabdil entregó las llaves de la Alhambra a Isabel y Fernando.",
+    "year": 1492,
+    "era": "Edad Moderna",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev028",
+    "title": "Colón llega a América",
+    "description": "Tres carabelas castellanas llegan a unas islas del Caribe buscando una ruta a Asia.",
+    "fact": "Colón murió convencido de haber llegado a las Indias.",
+    "year": 1492,
+    "era": "Edad Moderna",
+    "theme": "Exploraciones",
+    "scope": "España"
+  },
+  {
+    "id": "ev029",
+    "title": "Vasco da Gama llega a la India",
+    "description": "Una flota portuguesa llega por mar a la India rodeando África.",
+    "fact": "Abrió la ruta marítima de las especias para Europa.",
+    "year": 1498,
+    "era": "Edad Moderna",
+    "theme": "Exploraciones",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev030",
+    "title": "Balboa ve el Pacífico",
+    "description": "Un explorador español cruza Panamá y divisa un océano desconocido para los europeos.",
+    "fact": "Lo llamó Mar del Sur; Magallanes lo rebautizaría como Pacífico.",
+    "year": 1513,
+    "era": "Edad Moderna",
+    "theme": "Exploraciones",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev031",
+    "title": "Elcano completa la vuelta al mundo",
+    "description": "Una nao regresa a Sevilla tras dar la primera vuelta completa al planeta.",
+    "fact": "Salieron cinco naves y volvieron solo dieciocho hombres en una.",
+    "year": 1522,
+    "era": "Edad Moderna",
+    "theme": "Exploraciones",
+    "scope": "España"
+  },
+  {
+    "id": "ev032",
+    "title": "Copérnico publica su teoría heliocéntrica",
+    "description": "Un astrónomo polaco afirma que la Tierra gira alrededor del Sol, y no al revés.",
+    "fact": "El libro se publicó el año de su muerte.",
+    "year": 1543,
+    "era": "Edad Moderna",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev033",
+    "title": "Batalla de Lepanto",
+    "description": "La flota de la Liga Santa derrota a la otomana en el golfo de Corinto.",
+    "fact": "Cervantes fue herido allí y perdió el uso de la mano izquierda.",
+    "year": 1571,
+    "era": "Edad Moderna",
+    "theme": "Guerras",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev034",
+    "title": "La Armada Invencible",
+    "description": "La gran flota de Felipe II fracasa en su intento de invadir Inglaterra.",
+    "fact": "Las tormentas del Atlántico norte hundieron más barcos que los ingleses.",
+    "year": 1588,
+    "era": "Edad Moderna",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev035",
+    "title": "Se publica el Quijote",
+    "description": "Sale de imprenta la primera parte de las aventuras de don Quijote y Sancho Panza.",
+    "fact": "Es considerada la primera novela moderna.",
+    "year": 1605,
+    "era": "Edad Moderna",
+    "theme": "Arte y cultura",
+    "scope": "España"
+  },
+  {
+    "id": "ev036",
+    "title": "Galileo descubre las lunas de Júpiter",
+    "description": "Con un telescopio casero, un astrónomo italiano ve cuatro lunas girando en torno a Júpiter.",
+    "fact": "Era la prueba de que no todo giraba alrededor de la Tierra.",
+    "year": 1610,
+    "era": "Edad Moderna",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev037",
+    "title": "Velázquez pinta Las Meninas",
+    "description": "El pintor de cámara retrata a la infanta Margarita con su corte, y a sí mismo pintando.",
+    "fact": "El espejo del fondo refleja a los reyes, que estarían donde el espectador.",
+    "year": 1656,
+    "era": "Edad Moderna",
+    "theme": "Arte y cultura",
+    "scope": "España"
+  },
+  {
+    "id": "ev038",
+    "title": "Newton publica los Principia",
+    "description": "Un físico inglés formula la ley de la gravitación universal.",
+    "fact": "La manzana del jardín es probablemente una anécdota exagerada.",
+    "year": 1687,
+    "era": "Edad Moderna",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev039",
+    "title": "Watt patenta su máquina de vapor",
+    "description": "Un ingeniero escocés mejora la máquina de vapor y la hace práctica para las fábricas.",
+    "fact": "Su apellido da nombre a la unidad de potencia, el vatio.",
+    "year": 1769,
+    "era": "Edad Moderna",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev040",
+    "title": "Cook llega a Australia",
+    "description": "Un capitán británico cartografía la costa oriental de Australia y reclama el territorio.",
+    "fact": "En la bahía de Botany fondeó por primera vez en aquella costa.",
+    "year": 1770,
+    "era": "Edad Moderna",
+    "theme": "Exploraciones",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev041",
+    "title": "Independencia de Estados Unidos",
+    "description": "Las colonias británicas de Norteamérica declaran su independencia.",
+    "fact": "La declaración se firmó en Filadelfia un día de julio.",
+    "year": 1776,
+    "era": "Edad Moderna",
+    "theme": "Política",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev042",
+    "title": "Comienza la Revolución francesa",
+    "description": "El pueblo de París asalta la Bastilla y arranca una revolución que cambiará Europa.",
+    "fact": "El lema sería libertad, igualdad y fraternidad.",
+    "year": 1789,
+    "era": "Edad Moderna",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev043",
+    "title": "Levantamiento del Dos de Mayo",
+    "description": "Madrid se alza contra la ocupación napoleónica y es reprimido a tiros.",
+    "fact": "Goya pintó tanto la carga como los fusilamientos de la madrugada siguiente.",
+    "year": 1808,
+    "era": "Siglo XIX",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev044",
+    "title": "Constitución de Cádiz",
+    "description": "Las Cortes reunidas en Cádiz aprueban la primera constitución española.",
+    "fact": "La llamaron la Pepa porque se promulgó el día de San José.",
+    "year": 1812,
+    "era": "Siglo XIX",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev045",
+    "title": "Batalla de Waterloo",
+    "description": "Napoleón es derrotado definitivamente por británicos y prusianos en Bélgica.",
+    "fact": "Acabó exiliado en la isla de Santa Elena, donde murió.",
+    "year": 1815,
+    "era": "Siglo XIX",
+    "theme": "Guerras",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev046",
+    "title": "Independencia de México",
+    "description": "El Ejército Trigarante entra en Ciudad de México y se consuma la independencia.",
+    "fact": "Once años de guerra habían empezado con el Grito de Dolores.",
+    "year": 1821,
+    "era": "Siglo XIX",
+    "theme": "Política",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev047",
+    "title": "Primer ferrocarril público de vapor",
+    "description": "En Inglaterra, una locomotora de vapor transporta pasajeros entre dos ciudades.",
+    "fact": "La línea unía Stockton y Darlington, en el norte de Inglaterra.",
+    "year": 1825,
+    "era": "Siglo XIX",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev048",
+    "title": "Livingstone ve las cataratas Victoria",
+    "description": "Un explorador escocés llega a unas cataratas gigantescas del río Zambeze.",
+    "fact": "Las bautizó en honor a la reina Victoria; el nombre local significa humo que truena.",
+    "year": 1855,
+    "era": "Siglo XIX",
+    "theme": "Exploraciones",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev049",
+    "title": "Darwin publica El origen de las especies",
+    "description": "Un naturalista inglés propone que las especies evolucionan por selección natural.",
+    "fact": "Había guardado la idea durante más de veinte años antes de publicarla.",
+    "year": 1859,
+    "era": "Siglo XIX",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev050",
+    "title": "Comienza la Guerra Civil estadounidense",
+    "description": "Los estados del sur se separan y estalla una guerra por la esclavitud y la unión.",
+    "fact": "Terminó con la abolición de la esclavitud en todo el país.",
+    "year": 1861,
+    "era": "Siglo XIX",
+    "theme": "Guerras",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev051",
+    "title": "Revolución Gloriosa",
+    "description": "Un pronunciamiento militar destrona a Isabel II y abre un periodo de libertades.",
+    "fact": "De ahí saldrían la peseta y el sufragio universal masculino.",
+    "year": 1868,
+    "era": "Siglo XIX",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev052",
+    "title": "Primera final de la FA Cup",
+    "description": "Se juega la primera final de la copa de fútbol más antigua del mundo.",
+    "fact": "La ganó un equipo de ingenieros militares, los Wanderers.",
+    "year": 1872,
+    "era": "Siglo XIX",
+    "theme": "Deporte",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev053",
+    "title": "Primer torneo de Wimbledon",
+    "description": "En Londres se disputa el primer campeonato de tenis sobre hierba.",
+    "fact": "Solo se jugó el cuadro masculino y con raquetas de madera.",
+    "year": 1877,
+    "era": "Siglo XIX",
+    "theme": "Deporte",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev054",
+    "title": "Comienzan las obras de la Sagrada Familia",
+    "description": "Se pone la primera piedra de un templo barcelonés que Gaudí tomará poco después.",
+    "fact": "Sigue en construcción más de un siglo después.",
+    "year": 1882,
+    "era": "Siglo XIX",
+    "theme": "Arte y cultura",
+    "scope": "España"
+  },
+  {
+    "id": "ev055",
+    "title": "Benz patenta el automóvil",
+    "description": "Un ingeniero alemán patenta un vehículo de tres ruedas con motor de gasolina.",
+    "fact": "Su mujer, Bertha, hizo el primer viaje largo en coche sin avisarle.",
+    "year": 1886,
+    "era": "Siglo XIX",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev056",
+    "title": "Se inaugura la Torre Eiffel",
+    "description": "París estrena una torre de hierro de trescientos metros para su exposición universal.",
+    "fact": "Muchos parisinos la odiaron al principio y pidieron demolerla.",
+    "year": 1889,
+    "era": "Siglo XIX",
+    "theme": "Arte y cultura",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev057",
+    "title": "Röntgen descubre los rayos X",
+    "description": "Un físico alemán descubre unos rayos capaces de atravesar el cuerpo y ver los huesos.",
+    "fact": "La primera radiografía famosa fue la mano de su mujer.",
+    "year": 1895,
+    "era": "Siglo XIX",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev058",
+    "title": "Primera proyección de cine",
+    "description": "Dos hermanos franceses proyectan películas cortas ante público que paga entrada.",
+    "fact": "Una de ellas, la llegada de un tren, asustó a algunos espectadores.",
+    "year": 1895,
+    "era": "Siglo XIX",
+    "theme": "Arte y cultura",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev059",
+    "title": "Primeros Juegos Olímpicos modernos",
+    "description": "Atenas acoge unos juegos olímpicos renacidos con deportistas de varios países.",
+    "fact": "El maratón lo ganó un pastor griego, Spiridon Louis.",
+    "year": 1896,
+    "era": "Siglo XIX",
+    "theme": "Deporte",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev060",
+    "title": "Guerra hispano-estadounidense",
+    "description": "España pierde Cuba, Puerto Rico y Filipinas frente a Estados Unidos.",
+    "fact": "El desastre marcó a toda una generación de escritores.",
+    "year": 1898,
+    "era": "Siglo XIX",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev061",
+    "title": "Primer vuelo de los hermanos Wright",
+    "description": "Dos hermanos estadounidenses logran el primer vuelo propulsado y controlado.",
+    "fact": "Duró doce segundos y recorrió menos que la envergadura de un avión actual.",
+    "year": 1903,
+    "era": "Siglo XX",
+    "theme": "Ciencia e inventos",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev062",
+    "title": "Amundsen llega al Polo Sur",
+    "description": "Una expedición noruega alcanza el Polo Sur antes que la británica de Scott.",
+    "fact": "Scott y los suyos murieron en el viaje de regreso.",
+    "year": 1911,
+    "era": "Siglo XX",
+    "theme": "Exploraciones",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev063",
+    "title": "Comienza la Primera Guerra Mundial",
+    "description": "El asesinato de un archiduque en Sarajevo desencadena una guerra entre imperios europeos.",
+    "fact": "Se esperaba una guerra corta y duró más de cuatro años.",
+    "year": 1914,
+    "era": "Siglo XX",
+    "theme": "Guerras",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev064",
+    "title": "Revolución rusa",
+    "description": "Los bolcheviques toman el poder en Rusia y derriban al gobierno provisional.",
+    "fact": "El asalto al Palacio de Invierno se convirtió en el símbolo de la revolución.",
+    "year": 1917,
+    "era": "Siglo XX",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev065",
+    "title": "Primera película sonora",
+    "description": "Se estrena la primera película con diálogos sincronizados de la historia del cine.",
+    "fact": "El cantante de jazz acabó con la era del cine mudo en pocos años.",
+    "year": 1927,
+    "era": "Siglo XX",
+    "theme": "Arte y cultura",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev066",
+    "title": "Primer Mundial de fútbol",
+    "description": "Uruguay organiza y gana la primera copa del mundo de fútbol.",
+    "fact": "Solo participaron trece selecciones, casi todas americanas.",
+    "year": 1930,
+    "era": "Siglo XX",
+    "theme": "Deporte",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev067",
+    "title": "Comienza la Guerra Civil española",
+    "description": "Un golpe militar contra la República desemboca en una guerra de casi tres años.",
+    "fact": "El país quedó dividido y la contienda atrajo a voluntarios de todo el mundo.",
+    "year": 1936,
+    "era": "Siglo XX",
+    "theme": "Guerras",
+    "scope": "España"
+  },
+  {
+    "id": "ev068",
+    "title": "Juegos Olímpicos de Berlín",
+    "description": "La Alemania nazi acoge unos juegos que Jesse Owens convierte en su escaparate.",
+    "fact": "Owens ganó cuatro oros ante la mirada de Hitler.",
+    "year": 1936,
+    "era": "Siglo XX",
+    "theme": "Deporte",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev069",
+    "title": "Picasso pinta el Guernica",
+    "description": "Un bombardeo sobre una villa vasca inspira el cuadro antibélico más famoso.",
+    "fact": "Se expuso primero en París y tardó décadas en llegar a España.",
+    "year": 1937,
+    "era": "Siglo XX",
+    "theme": "Arte y cultura",
+    "scope": "España"
+  },
+  {
+    "id": "ev070",
+    "title": "Comienza la Segunda Guerra Mundial",
+    "description": "Alemania invade Polonia y estalla la guerra más mortífera de la historia.",
+    "fact": "Duró seis años y se extendió por Europa, África, Asia y el Pacífico.",
+    "year": 1939,
+    "era": "Siglo XX",
+    "theme": "Guerras",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev071",
+    "title": "Bomba atómica sobre Hiroshima",
+    "description": "Estados Unidos lanza la primera bomba atómica sobre una ciudad japonesa.",
+    "fact": "Días después cayó otra sobre Nagasaki y Japón se rindió.",
+    "year": 1945,
+    "era": "Siglo XX",
+    "theme": "Guerras",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev072",
+    "title": "Independencia de la India",
+    "description": "La India se independiza del Reino Unido y se parte en dos países.",
+    "fact": "La partición creó también Pakistán y desplazó a millones de personas.",
+    "year": 1947,
+    "era": "Siglo XX",
+    "theme": "Política",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev073",
+    "title": "El Maracanazo",
+    "description": "Uruguay gana el Mundial en el estadio de Maracaná ante el anfitrión, Brasil.",
+    "fact": "El silencio de casi doscientas mil personas se hizo legendario.",
+    "year": 1950,
+    "era": "Siglo XX",
+    "theme": "Deporte",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev074",
+    "title": "Primera ascensión al Everest",
+    "description": "Un neozelandés y un sherpa alcanzan la cima más alta del planeta.",
+    "fact": "Hillary y Tenzing Norgay llegaron juntos a la cumbre.",
+    "year": 1953,
+    "era": "Siglo XX",
+    "theme": "Exploraciones",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev075",
+    "title": "Sputnik, primer satélite",
+    "description": "La Unión Soviética pone en órbita el primer satélite artificial.",
+    "fact": "Su pitido por radio se pudo escuchar en todo el mundo.",
+    "year": 1957,
+    "era": "Siglo XX",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev076",
+    "title": "Gagarin, primer hombre en el espacio",
+    "description": "Un cosmonauta soviético da una vuelta completa a la Tierra en una cápsula.",
+    "fact": "El vuelo duró menos de dos horas.",
+    "year": 1961,
+    "era": "Siglo XX",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev077",
+    "title": "España gana la Eurocopa",
+    "description": "La selección española gana su primera Eurocopa en el Bernabéu ante la URSS.",
+    "fact": "El gol de Marcelino de cabeza decidió la final.",
+    "year": 1964,
+    "era": "Siglo XX",
+    "theme": "Deporte",
+    "scope": "España"
+  },
+  {
+    "id": "ev078",
+    "title": "Llegada del hombre a la Luna",
+    "description": "Dos astronautas estadounidenses pisan la superficie lunar ante las cámaras.",
+    "fact": "Seiscientos millones de personas lo vieron por televisión.",
+    "year": 1969,
+    "era": "Siglo XX",
+    "theme": "Ciencia e inventos",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev079",
+    "title": "Festival de Woodstock",
+    "description": "Medio millón de jóvenes se reúne tres días de música y barro en una granja.",
+    "fact": "Se convirtió en el símbolo de la contracultura de su década.",
+    "year": 1969,
+    "era": "Siglo XX",
+    "theme": "Arte y cultura",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev080",
+    "title": "Muere Franco",
+    "description": "El dictador español muere tras casi cuarenta años en el poder.",
+    "fact": "Su muerte abrió el camino a la Transición democrática.",
+    "year": 1975,
+    "era": "Siglo XX",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev081",
+    "title": "Se estrena La guerra de las galaxias",
+    "description": "Una película de aventuras espaciales cambia para siempre el cine comercial.",
+    "fact": "Nadie en el estudio esperaba aquel éxito, ni siquiera su director.",
+    "year": 1977,
+    "era": "Siglo XX",
+    "theme": "Arte y cultura",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev082",
+    "title": "Constitución española",
+    "description": "Los españoles aprueban en referéndum una constitución democrática.",
+    "fact": "Es la que sigue vigente hoy, con dos reformas menores.",
+    "year": 1978,
+    "era": "Siglo XX",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev083",
+    "title": "Golpe de Estado del 23-F",
+    "description": "Guardias civiles armados asaltan el Congreso durante la investidura de un presidente.",
+    "fact": "El mensaje televisado del rey a medianoche frenó el golpe.",
+    "year": 1981,
+    "era": "Siglo XX",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev084",
+    "title": "Accidente de Chernóbil",
+    "description": "Explota un reactor nuclear en la Ucrania soviética y contamina media Europa.",
+    "fact": "La ciudad de Prípiat quedó abandonada de un día para otro.",
+    "year": 1986,
+    "era": "Siglo XX",
+    "theme": "Ciencia e inventos",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev085",
+    "title": "Caída del Muro de Berlín",
+    "description": "Los berlineses derriban el muro que dividía su ciudad desde hacía décadas.",
+    "fact": "Alemania se reunificó al año siguiente.",
+    "year": 1989,
+    "era": "Siglo XX",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev086",
+    "title": "Disolución de la Unión Soviética",
+    "description": "La URSS se desintegra en quince repúblicas independientes.",
+    "fact": "La bandera roja se arrió del Kremlin el día de Navidad.",
+    "year": 1991,
+    "era": "Siglo XX",
+    "theme": "Política",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev087",
+    "title": "Juegos Olímpicos de Barcelona",
+    "description": "Barcelona acoge unos juegos que transforman la ciudad y abren su frente marítimo.",
+    "fact": "El arquero paralímpico encendió el pebetero con una flecha.",
+    "year": 1992,
+    "era": "Siglo XX",
+    "theme": "Deporte",
+    "scope": "España"
+  },
+  {
+    "id": "ev088",
+    "title": "Se publica Harry Potter y la piedra filosofal",
+    "description": "Una escritora británica publica la primera novela de un niño mago.",
+    "fact": "Había sido rechazada por varias editoriales antes de ver la luz.",
+    "year": 1997,
+    "era": "Siglo XX",
+    "theme": "Arte y cultura",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev089",
+    "title": "Atentados del 11-S",
+    "description": "Aviones secuestrados se estrellan contra las Torres Gemelas de Nueva York.",
+    "fact": "Cambiaron la seguridad aérea y la política mundial.",
+    "year": 2001,
+    "era": "Siglo XXI",
+    "theme": "Guerras",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev090",
+    "title": "Atentados del 11-M",
+    "description": "Bombas en trenes de cercanías de Madrid matan a casi doscientas personas.",
+    "fact": "Fueron obra de una célula yihadista, tres días antes de unas elecciones.",
+    "year": 2004,
+    "era": "Siglo XXI",
+    "theme": "Política",
+    "scope": "España"
+  },
+  {
+    "id": "ev091",
+    "title": "Nadal gana su primer Roland Garros",
+    "description": "Un tenista mallorquín de diecinueve años gana en París el primero de sus muchos títulos.",
+    "fact": "Acabaría siendo el rey indiscutible de la tierra batida.",
+    "year": 2005,
+    "era": "Siglo XXI",
+    "theme": "Deporte",
+    "scope": "España"
+  },
+  {
+    "id": "ev092",
+    "title": "Se presenta el iPhone",
+    "description": "Apple presenta un teléfono con pantalla táctil que reinventa el móvil.",
+    "fact": "Steve Jobs lo anunció como tres aparatos en uno.",
+    "year": 2007,
+    "era": "Siglo XXI",
+    "theme": "Ciencia e inventos",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev093",
+    "title": "Se estrena Avatar",
+    "description": "Una película en tres dimensiones sobre un planeta azul bate récords de taquilla.",
+    "fact": "Fue la más taquillera de la historia durante casi una década.",
+    "year": 2009,
+    "era": "Siglo XXI",
+    "theme": "Arte y cultura",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev094",
+    "title": "España gana el Mundial de fútbol",
+    "description": "La selección española gana su primer Mundial con un gol en la prórroga.",
+    "fact": "Iniesta marcó el tanto decisivo ante Países Bajos en Sudáfrica.",
+    "year": 2010,
+    "era": "Siglo XXI",
+    "theme": "Deporte",
+    "scope": "España"
+  },
+  {
+    "id": "ev095",
+    "title": "El robot Curiosity aterriza en Marte",
+    "description": "Un laboratorio rodante desciende sobre Marte colgado de una grúa volante.",
+    "fact": "La maniobra se llamó los siete minutos de terror.",
+    "year": 2012,
+    "era": "Siglo XXI",
+    "theme": "Exploraciones",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev096",
+    "title": "La sonda Rosetta llega a un cometa",
+    "description": "Una nave europea alcanza un cometa y suelta un módulo que aterriza en él.",
+    "fact": "Había viajado diez años para encontrarse con una roca de hielo.",
+    "year": 2014,
+    "era": "Siglo XXI",
+    "theme": "Exploraciones",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev097",
+    "title": "Primera foto de un agujero negro",
+    "description": "Una red de telescopios de todo el planeta fotografía la sombra de un agujero negro.",
+    "fact": "La imagen, un anillo naranja borroso, dio la vuelta al mundo.",
+    "year": 2019,
+    "era": "Siglo XXI",
+    "theme": "Ciencia e inventos",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev098",
+    "title": "La OMS declara la pandemia de covid",
+    "description": "Un coronavirus nuevo se extiende por el mundo y confina a media humanidad.",
+    "fact": "Las vacunas llegaron en menos de un año, un récord histórico.",
+    "year": 2020,
+    "era": "Siglo XXI",
+    "theme": "Ciencia e inventos",
+    "scope": "Mundo"
+  },
+  {
+    "id": "ev099",
+    "title": "Rusia invade Ucrania",
+    "description": "El ejército ruso invade Ucrania y desata la mayor guerra en Europa en décadas.",
+    "fact": "Millones de ucranianos huyeron del país en las primeras semanas.",
+    "year": 2022,
+    "era": "Siglo XXI",
+    "theme": "Guerras",
+    "scope": "Europa"
+  },
+  {
+    "id": "ev100",
+    "title": "España gana el Mundial femenino",
+    "description": "La selección femenina española gana su primer Mundial de fútbol.",
+    "fact": "Olga Carmona marcó el gol de la final ante Inglaterra.",
+    "year": 2023,
+    "era": "Siglo XXI",
+    "theme": "Deporte",
+    "scope": "España"
+  }
+]
